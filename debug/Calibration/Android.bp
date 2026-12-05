@@ -1,0 +1,15 @@
+// Debug builds only: calibration page for screenshot comparison between the a11 emulator
+// profile and the A11 reference emulator (and later houji). min_sdk 30 so it also installs on A11.
+
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "SmartiscanCalibration",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "30",
+}

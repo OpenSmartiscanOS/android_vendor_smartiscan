@@ -16,6 +16,7 @@ PRODUCT_COPY_FILES += \
 # userdebug / eng only
 PRODUCT_PACKAGES_DEBUG += \
     SmartiscanHello \
+    SmartiscanCalibration \
     SmartiscanThemePreloader
 
 # Debug theme packs (THEME-SPEC 4.5): theme apks installed to /data on first boot by
