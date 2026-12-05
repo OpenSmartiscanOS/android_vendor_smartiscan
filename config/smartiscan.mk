@@ -1,4 +1,9 @@
-# Smartiscan product configuration, inherited from device/xiaomi/houji/device.mk
-# and the emulator product. Empty for S0.1.
+# Smartiscan product configuration. Inherited by every Smartiscan device
+# (device/xiaomi/houji/device.mk, the emulator lineage_sdk_phone_x86_64, ...).
+# Must stay device-independent.
 
 PRODUCT_PACKAGES +=
+
+# userdebug / eng only
+PRODUCT_PACKAGES_DEBUG += \
+    SmartiscanHello
