@@ -1,0 +1,26 @@
+// Debug builds only: installs theme apks shipped in /system_ext/etc/smartiscan/theme-packs/
+// to /data once (THEME-SPEC 4.5). Public API only.
+
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "SmartiscanThemePreloader",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "36",
+    system_ext_specific: true,
+    privileged: true,
+    certificate: "platform",
+    required: ["privapp-permissions-org.smartiscan.themepreloader.xml"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-org.smartiscan.themepreloader.xml",
+    src: "privapp-permissions-org.smartiscan.themepreloader.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

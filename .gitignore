@@ -1,0 +1,4 @@
+# local build settings, e.g. SMARTISCAN_THEME_PACKS (may point at Smartisan-derived packs)
+/config/local.mk
+# debug theme packs (may be Smartisan-derived): never commit
+/theme-packs/

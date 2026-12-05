@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- /product/overlay/config/config.xml: gesture navigation on by default (still mutable, so the
+     user can switch to 3-button in Settings). Overlays must be configured in their own partition. -->
+<config>
+    <overlay package="com.android.internal.systemui.navbar.gestural" enabled="true" />
+</config>
