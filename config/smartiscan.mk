@@ -44,7 +44,7 @@ PRODUCT_PACKAGES_DEBUG += \
     SmartiscanSdkSample \
     SmartiscanSdkSampleNoPerm \
     SmartiscanThemeTest \
-    SmartiscanResProbe
+    SmartiscanUiShowcase
 
 # Debug theme packs (THEME-SPEC 4.5): theme apks installed to /data on first boot by
 # SmartiscanThemePreloader. Soong only copies files inside the source tree, so packs live in the
