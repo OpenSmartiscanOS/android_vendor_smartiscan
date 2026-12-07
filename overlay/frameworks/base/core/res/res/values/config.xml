@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static overlay of framework-res (merged at build time, not a runtime resource overlay). -->
+<resources>
+    <!-- Class names of device-specific services inheriting com.android.server.SystemService, started
+         by SystemServer in array order. One list for all of Smartiscan: an overlay replaces the
+         whole array, so add entries here instead of in another overlay. -->
+    <string-array name="config_deviceSpecificSystemServices" translatable="false">
+        <item>org.smartiscan.server.SmartiscanService</item>
+    </string-array>
+</resources>

@@ -7,6 +7,16 @@
 
 PRODUCT_PACKAGES += smartiscand
 
+# system_server shell (P0.2): the jar is on SYSTEMSERVERCLASSPATH, SystemServer starts the class listed in
+# config_deviceSpecificSystemServices (static framework-res overlay below). No frameworks/base change.
+PRODUCT_PACKAGES += smartiscan-service
+PRODUCT_SYSTEM_SERVER_JARS_EXTRA += system_ext:smartiscan-service
+# Static overlay, merged into framework-res.apk at build time. PRODUCT_ENFORCE_RRO_TARGETS is "*" in this
+# build, which would turn the directory into a runtime resource overlay (RRO), so exclude it (same
+# mechanism as vendor/lineage/overlay/no-rro). AGENTS.md: no RRO.
+PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay
+
 # smartiscand policy: system_ext private sepolicy shipped with frameworks/smartiscan (P0.1).
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += frameworks/smartiscan/sepolicy/private
 
