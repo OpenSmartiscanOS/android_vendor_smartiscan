@@ -7,6 +7,9 @@
 
 PRODUCT_PACKAGES += smartiscand
 
+# SDK (P0.3): the shared library and the package that declares org.smartiscan.permission.*
+PRODUCT_PACKAGES += org.smartiscan.sdk SmartiscanPlatform
+
 # system_server shell (P0.2): the jar is on SYSTEMSERVERCLASSPATH, SystemServer starts the class listed in
 # config_deviceSpecificSystemServices (static framework-res overlay below). No frameworks/base change.
 PRODUCT_PACKAGES += smartiscan-service
@@ -31,7 +34,8 @@ PRODUCT_PACKAGES_DEBUG += \
     SmartiscanHello \
     SmartiscanCalibration \
     SmartiscanThemePreloader \
-    SmartiscanDaemonTest
+    SmartiscanSdkSample \
+    SmartiscanSdkSampleNoPerm
 
 # Debug theme packs (THEME-SPEC 4.5): theme apks installed to /data on first boot by
 # SmartiscanThemePreloader. Soong only copies files inside the source tree, so packs live in the
