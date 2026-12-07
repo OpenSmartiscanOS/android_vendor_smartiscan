@@ -13,6 +13,10 @@ PRODUCT_PACKAGES += org.smartiscan.sdk SmartiscanPlatform
 # Theme engine (P0.4): worker started by smartiscand, placeholder default theme in system_ext/etc
 PRODUCT_PACKAGES += smartiscan_theme_worker smartiscan_default_theme
 
+# Design system (P0.5): resource package loaded into every process by the frameworks/base hook
+# (HOOKS.md), and the shared library with the controls
+PRODUCT_PACKAGES += framework-smartiscan-res org.smartiscan.ui
+
 # system_server shell (P0.2): the jar is on SYSTEMSERVERCLASSPATH, SystemServer starts the class listed in
 # config_deviceSpecificSystemServices (static framework-res overlay below). No frameworks/base change.
 PRODUCT_PACKAGES += smartiscan-service
@@ -39,7 +43,8 @@ PRODUCT_PACKAGES_DEBUG += \
     SmartiscanThemePreloader \
     SmartiscanSdkSample \
     SmartiscanSdkSampleNoPerm \
-    SmartiscanThemeTest
+    SmartiscanThemeTest \
+    SmartiscanResProbe
 
 # Debug theme packs (THEME-SPEC 4.5): theme apks installed to /data on first boot by
 # SmartiscanThemePreloader. Soong only copies files inside the source tree, so packs live in the
