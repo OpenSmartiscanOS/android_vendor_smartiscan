@@ -5,7 +5,10 @@
 # Optional, gitignored local settings (e.g. SMARTISCAN_THEME_PACKS for debug builds).
 -include vendor/smartiscan/config/local.mk
 
-PRODUCT_PACKAGES +=
+PRODUCT_PACKAGES += smartiscand
+
+# smartiscand policy: system_ext private sepolicy shipped with frameworks/smartiscan (P0.1).
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += frameworks/smartiscan/sepolicy/private
 
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16.
 # The overlay must be in the image: a config.xml naming a missing overlay aborts zygote.
@@ -17,7 +20,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES_DEBUG += \
     SmartiscanHello \
     SmartiscanCalibration \
-    SmartiscanThemePreloader
+    SmartiscanThemePreloader \
+    SmartiscanDaemonTest
 
 # Debug theme packs (THEME-SPEC 4.5): theme apks installed to /data on first boot by
 # SmartiscanThemePreloader. Soong only copies files inside the source tree, so packs live in the
