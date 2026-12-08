@@ -35,7 +35,8 @@ PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay
 PRODUCT_PACKAGES += smartiscan-defaults smartiscan-profile-houji
 PRODUCT_SYSTEM_EXT_PROPERTIES += ro.smartiscan.device_profile=houji
 
-# Apps (P0.7 onwards). LineageOS ExactCalculator stays in the product for now.
+# Apps (P0.7 onwards). SmartiscanCalculator replaces LineageOS ExactCalculator (removed in vendor/lineage
+# and from the manifest).
 PRODUCT_PACKAGES += SmartiscanCalculator
 
 # smartiscand policy: system_ext private sepolicy shipped with frameworks/smartiscan (P0.1).
