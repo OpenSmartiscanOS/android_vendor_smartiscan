@@ -38,8 +38,10 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += ro.smartiscan.device_profile=houji
 # Apps (P0.7 onwards). SmartiscanCalculator replaces LineageOS ExactCalculator (removed in vendor/lineage
 # and from the manifest).
 PRODUCT_PACKAGES += SmartiscanCalculator
-# P1.1: home screen. Trebuchet stays for gesture navigation and recents until P1.2.
+# P1.1: home screen. Gesture navigation and recents stay in Launcher3 QuickStep (our fork, P1.2).
 PRODUCT_PACKAGES += SmartiscanLauncher
+# P1.2: Smartisan recents in the Launcher3 fork; its org.smartiscan.permission.* allowlist
+PRODUCT_PACKAGES += privapp-permissions-com.android.launcher3-smartiscan.xml
 
 # smartiscand policy: system_ext private sepolicy shipped with frameworks/smartiscan (P0.1).
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += frameworks/smartiscan/sepolicy/private

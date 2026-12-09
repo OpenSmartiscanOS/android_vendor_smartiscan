@@ -1,1 +1,9 @@
 // Smartiscan vendor modules. Added by later tasks.
+
+// P1.2: priv-app allowlist of the Smartisan recents in Launcher3 (not platform signed)
+prebuilt_etc {
+    name: "privapp-permissions-com.android.launcher3-smartiscan.xml",
+    src: "privapp-permissions-com.android.launcher3-smartiscan.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

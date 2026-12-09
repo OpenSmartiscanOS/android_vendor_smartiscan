@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Privileged permissions of the Smartisan recents in Launcher3 (P1.2). Launcher3 is not platform
+     signed, so its org.smartiscan.permission.* (signature|privileged) come from this allowlist. -->
+<permissions>
+    <privapp-permissions package="com.android.launcher3">
+        <!-- the desktop picture behind the recents (org.smartiscan.launcher HomeSnapshotProvider) -->
+        <permission name="org.smartiscan.permission.HOME_SNAPSHOT" />
+    </privapp-permissions>
+</permissions>
