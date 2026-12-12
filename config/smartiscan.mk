@@ -42,6 +42,9 @@ PRODUCT_PACKAGES += SmartiscanCalculator
 PRODUCT_PACKAGES += SmartiscanLauncher
 # P1.2: Smartisan recents in the Launcher3 fork; its org.smartiscan.permission.* allowlist
 PRODUCT_PACKAGES += privapp-permissions-com.android.launcher3-smartiscan.xml
+# P1.4w: wallpaper app (history provider, lock / desktop wallpaper pages); its privapp allowlist is a
+# required module of the app
+PRODUCT_PACKAGES += SmartiscanWallpaper
 
 # smartiscand policy: system_ext private sepolicy shipped with frameworks/smartiscan (P0.1).
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += frameworks/smartiscan/sepolicy/private
