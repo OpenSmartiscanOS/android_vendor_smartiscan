@@ -11,4 +11,13 @@
     <!-- P1.5 volume panel: A11 has 16 steps for ring and notification too. -->
     <integer name="config_audio_ring_vol_steps">16</integer>
     <integer name="config_audio_notif_vol_steps">16</integer>
+
+    <!-- P1.5 power menu: A11 PhoneWindowManagerSMT long press is 1500 ms (the SystemUI adapter adds the
+         A11 500 ms before the menu). Also the default long press of every PWM single key rule. -->
+    <integer name="config_globalActionsKeyTimeout">1500</integer>
+    <!-- 1 = global actions menu (Lineage sets it too; kept here so it does not drift). -->
+    <integer name="config_longPressOnPowerBehavior">1</integer>
+    <!-- A11 PhoneWindowManagerSMT schedules the long press with the screen off too (user 2026-12-13: as A11).
+         Lineage sets it in overlay/common, but that product RRO is not enabled on our builds. -->
+    <bool name="config_supportLongPressPowerWhenNonInteractive">true</bool>
 </resources>
