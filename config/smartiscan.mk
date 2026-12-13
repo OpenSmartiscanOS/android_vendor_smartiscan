@@ -58,6 +58,14 @@ PRODUCT_PACKAGES += SmartiscanWallpaper
 # smartiscand policy: system_ext private sepolicy shipped with frameworks/smartiscan (P0.1).
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += frameworks/smartiscan/sepolicy/private
 
+# P1.6 setup wizard (spec-a 1.2): SMARTISCAN_SETUPWIZARD=1 installs SmartiscanSetupWizard, whose overrides
+# drop the LineageOS wizard and AOSP Provision; 0 leaves them (the LineageOS wizard) in the image.
+SMARTISCAN_SETUPWIZARD ?= 1
+PRODUCT_SYSTEM_EXT_PROPERTIES += ro.smartiscan.setupwizard=$(SMARTISCAN_SETUPWIZARD)
+ifeq ($(SMARTISCAN_SETUPWIZARD),1)
+PRODUCT_PACKAGES += SmartiscanSetupWizard
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns
