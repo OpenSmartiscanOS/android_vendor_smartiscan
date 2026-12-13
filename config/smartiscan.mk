@@ -21,6 +21,15 @@ PRODUCT_PACKAGES += framework-smartiscan-res org.smartiscan.ui
 # config_deviceSpecificSystemServices (static framework-res overlay below). No frameworks/base change.
 PRODUCT_PACKAGES += smartiscan-service
 PRODUCT_SYSTEM_SERVER_JARS_EXTRA += system_ext:smartiscan-service
+
+# P1.5 volume panel: A11 uses 16 steps for every stream (reference dumpsys audio Max=16).
+# Ring and notification steps are framework resources (overlay/.../config.xml).
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.config.media_vol_steps=16 \
+    ro.config.alarm_vol_steps=16 \
+    ro.config.system_vol_steps=16 \
+    ro.config.vc_call_vol_steps=16
+
 # Static overlay, merged into framework-res.apk at build time. PRODUCT_ENFORCE_RRO_TARGETS is "*" in this
 # build, which would turn the directory into a runtime resource overlay (RRO), so exclude it (same
 # mechanism as vendor/lineage/overlay/no-rro). AGENTS.md: no RRO.

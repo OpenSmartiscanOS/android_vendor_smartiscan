@@ -7,4 +7,8 @@
     <string-array name="config_deviceSpecificSystemServices" translatable="false">
         <item>org.smartiscan.server.SmartiscanService</item>
     </string-array>
+
+    <!-- P1.5 volume panel: A11 has 16 steps for ring and notification too. -->
+    <integer name="config_audio_ring_vol_steps">16</integer>
+    <integer name="config_audio_notif_vol_steps">16</integer>
 </resources>
