@@ -58,11 +58,13 @@ PRODUCT_PACKAGES += SmartiscanWallpaper
 # smartiscand policy: system_ext private sepolicy shipped with frameworks/smartiscan (P0.1).
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += frameworks/smartiscan/sepolicy/private
 
-# Gesture navigation is the default, using the navbar-mode overlay that ships with A16.
-# The overlay must be in the image: a config.xml naming a missing overlay aborts zygote.
+# Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
+# OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
+# switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns
+# every other product overlay (Lineage common RRO, app RROs) into mutable, default-disabled overlays.
 PRODUCT_PACKAGES += NavigationBarModeGesturalOverlay
-PRODUCT_COPY_FILES += \
-    vendor/smartiscan/overlay-config/product-config.xml:$(TARGET_COPY_OUT_PRODUCT)/overlay/config/config.xml
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.boot.vendor.overlay.theme=com.android.internal.systemui.navbar.gestural
 
 # userdebug / eng only
 PRODUCT_PACKAGES_DEBUG += \
