@@ -66,6 +66,16 @@ ifeq ($(SMARTISCAN_SETUPWIZARD),1)
 PRODUCT_PACKAGES += SmartiscanSetupWizard
 endif
 
+# P2.1 phone app (user 2026-12-14): SMARTISCAN_DIALER=1 installs SmartiscanDialer, which overrides the LineageOS
+# dialer, and makes it the default / system dialer through a static overlay (config_defaultDialer and the Telecom
+# class names; excluded from RRO like vendor/smartiscan/overlay). 0 leaves the LineageOS dialer.
+SMARTISCAN_DIALER ?= 1
+ifeq ($(SMARTISCAN_DIALER),1)
+PRODUCT_PACKAGES += SmartiscanDialer
+PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-dialer
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-dialer
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns

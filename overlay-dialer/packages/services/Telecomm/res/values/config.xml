@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static overlay of Telecom (not an RRO), only with SMARTISCAN_DIALER=1. With config_defaultDialer they name
+     the system dialer components Telecom falls back to (DefaultDialerCache). -->
+<resources>
+    <string name="incall_default_class" translatable="false">org.smartiscan.dialer.call.InCallServiceImpl</string>
+    <string name="dialer_default_class" translatable="false">org.smartiscan.dialer.dialtacts.DialtactsActivity</string>
+</resources>

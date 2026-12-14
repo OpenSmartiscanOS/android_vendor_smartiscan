@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static overlay of framework-res (not an RRO), only with SMARTISCAN_DIALER=1. P2.1: the Smartiscan phone
+     app is the default and system dialer (user 2026-12-14: build time default, no LineageOS dialer). -->
+<resources>
+    <string name="config_defaultDialer" translatable="false">org.smartiscan.dialer</string>
+</resources>
