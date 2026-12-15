@@ -87,6 +87,16 @@ PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-contacts
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-contacts
 endif
 
+# P2.3 messaging app (user 2026-12-15): SMARTISCAN_MMS=1 installs SmartiscanMms, which overrides the LineageOS
+# messaging app (listed by build/make aosp_product.mk and vendor/lineage telephony.mk), and makes it the default SMS
+# app through a static overlay (config_defaultSms). 0 leaves the LineageOS messaging app.
+SMARTISCAN_MMS ?= 1
+ifeq ($(SMARTISCAN_MMS),1)
+PRODUCT_PACKAGES += SmartiscanMms
+PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-mms
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-mms
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns

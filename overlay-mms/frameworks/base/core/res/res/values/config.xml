@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static overlay of framework-res (not an RRO), only with SMARTISCAN_MMS=1. P2.3: the Smartiscan messaging app is
+     the default SMS app (user 2026-12-15: no LineageOS messaging app). -->
+<resources>
+    <string name="config_defaultSms" translatable="false">org.smartiscan.mms</string>
+</resources>
