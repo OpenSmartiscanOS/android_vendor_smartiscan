@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static overlay of framework-res (not an RRO), only with SMARTISCAN_CONTACTS=1. P2.2: the Smartiscan contacts
+     app holds the hidden system role SYSTEM_CONTACTS (user 2026-12-15: no LineageOS contacts app). -->
+<resources>
+    <string name="config_systemContacts" translatable="false">org.smartiscan.contacts</string>
+</resources>

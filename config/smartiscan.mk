@@ -76,6 +76,17 @@ PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-dialer
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-dialer
 endif
 
+# P2.2 contacts app (user 2026-12-15): SMARTISCAN_CONTACTS=1 installs SmartiscanContacts, which overrides the
+# LineageOS contacts app (listed by build/make handheld_product.mk, so overrides rather than removing the source),
+# and makes it the SYSTEM_CONTACTS role holder through a static overlay (config_systemContacts). The contacts and
+# favourites pages are in SmartiscanDialer. 0 leaves the LineageOS contacts app.
+SMARTISCAN_CONTACTS ?= 1
+ifeq ($(SMARTISCAN_CONTACTS),1)
+PRODUCT_PACKAGES += SmartiscanContacts
+PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-contacts
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-contacts
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns
