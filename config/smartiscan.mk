@@ -97,6 +97,14 @@ PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-mms
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-mms
 endif
 
+# P3 settings app (D6, user 2026-12-16): SMARTISCAN_SETTINGS=1 installs SmartiscanSettings (A11 style settings, takes
+# the Settings.ACTION_* intents with priority 100). The LineageOS settings stay during development; they are
+# dropped (overrides) before the houji image. 0 leaves only the LineageOS settings.
+SMARTISCAN_SETTINGS ?= 1
+ifeq ($(SMARTISCAN_SETTINGS),1)
+PRODUCT_PACKAGES += SmartiscanSettings
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns
