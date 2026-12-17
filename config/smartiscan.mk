@@ -44,6 +44,18 @@ PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay
 PRODUCT_PACKAGES += smartiscan-defaults smartiscan-profile-houji
 PRODUCT_SYSTEM_EXT_PROPERTIES += ro.smartiscan.device_profile=houji
 
+# Product version (About page: "v" + first part is the short form on the logo; tapping the logo 15 times shows
+# the full string as the software version, A11 ro.smartisan.version). Format <version>-<yyyymmdd>-<variant>.
+# Bump SMARTISCAN_VERSION / _DATE by hand for a release; the property only reaches an image on the next full build.
+SMARTISCAN_VERSION ?= 1.0.0
+SMARTISCAN_VERSION_DATE ?= 20261218
+PRODUCT_SYSTEM_EXT_PROPERTIES += ro.smartiscan.version=$(SMARTISCAN_VERSION)-$(SMARTISCAN_VERSION_DATE)-$(TARGET_BUILD_VARIANT)
+
+# Bluetooth pairing / access prompts (settings-p3-remaining.md H1): the Bluetooth stack sends PAIRING_CANCEL, the MAP / SAP /
+# HFP phone book access requests and their cancels to the package in this property (default: config pairing_ui_package =
+# com.android.settings). The settings app answers them (org.smartiscan.settings bluetooth/). bluetooth_prop, system side.
+PRODUCT_SYSTEM_EXT_PROPERTIES += bluetooth.pairing_ui_package.name=org.smartiscan.settings
+
 # Apps (P0.7 onwards). SmartiscanCalculator replaces LineageOS ExactCalculator (removed in vendor/lineage
 # and from the manifest).
 PRODUCT_PACKAGES += SmartiscanCalculator
