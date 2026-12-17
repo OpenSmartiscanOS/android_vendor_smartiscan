@@ -108,10 +108,10 @@ endif
 # P3.5 system package installer (user 2026-12-17, spec docs/rebuild/packageinstaller-spec.md section 4.3):
 # SMARTISCAN_PACKAGEINSTALLER=1 installs SmartiscanPackageInstaller (org.smartiscan.packageinstaller), whose overrides
 # drop the A16 PackageInstaller from the image (PMS needs exactly one ACTION_INSTALL_PACKAGE system handler, so the
-# two never ship together). 0 leaves only the A16 PackageInstaller. Default 0 until the I2 acceptance, then 1.
+# two never ship together). 0 leaves only the A16 PackageInstaller. Default 1 since the I2 acceptance (user 2026-12-18).
 # The only hard-coded dependency left is LineageOS Settings config_package_installer_package_name (its "cannot be
 # disabled" list), which goes away with the LineageOS settings before the houji image.
-SMARTISCAN_PACKAGEINSTALLER ?= 0
+SMARTISCAN_PACKAGEINSTALLER ?= 1
 PRODUCT_SYSTEM_EXT_PROPERTIES += ro.smartiscan.packageinstaller=$(SMARTISCAN_PACKAGEINSTALLER)
 ifeq ($(SMARTISCAN_PACKAGEINSTALLER),1)
 PRODUCT_PACKAGES += SmartiscanPackageInstaller
