@@ -105,6 +105,18 @@ ifeq ($(SMARTISCAN_SETTINGS),1)
 PRODUCT_PACKAGES += SmartiscanSettings
 endif
 
+# P3.5 system package installer (user 2026-12-17, spec docs/rebuild/packageinstaller-spec.md section 4.3):
+# SMARTISCAN_PACKAGEINSTALLER=1 installs SmartiscanPackageInstaller (org.smartiscan.packageinstaller), whose overrides
+# drop the A16 PackageInstaller from the image (PMS needs exactly one ACTION_INSTALL_PACKAGE system handler, so the
+# two never ship together). 0 leaves only the A16 PackageInstaller. Default 0 until the I2 acceptance, then 1.
+# The only hard-coded dependency left is LineageOS Settings config_package_installer_package_name (its "cannot be
+# disabled" list), which goes away with the LineageOS settings before the houji image.
+SMARTISCAN_PACKAGEINSTALLER ?= 0
+PRODUCT_SYSTEM_EXT_PROPERTIES += ro.smartiscan.packageinstaller=$(SMARTISCAN_PACKAGEINSTALLER)
+ifeq ($(SMARTISCAN_PACKAGEINSTALLER),1)
+PRODUCT_PACKAGES += SmartiscanPackageInstaller
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns
