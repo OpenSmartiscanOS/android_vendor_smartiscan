@@ -117,6 +117,15 @@ ifeq ($(SMARTISCAN_SETTINGS),1)
 PRODUCT_PACKAGES += SmartiscanSettings
 endif
 
+# Explicit replacement checkpoint only: this module owns the original com.android.settings name
+# and overrides Lineage Settings. Keep disabled while both UIs are used for development.
+SMARTISCAN_SETTINGS_COMPAT ?= 0
+ifeq ($(SMARTISCAN_SETTINGS),1)
+ifeq ($(SMARTISCAN_SETTINGS_COMPAT),1)
+PRODUCT_PACKAGES += SmartiscanSettingsCompat
+endif
+endif
+
 # P3.5 system package installer (user 2026-12-17, spec docs/rebuild/packageinstaller-spec.md section 4.3):
 # SMARTISCAN_PACKAGEINSTALLER=1 installs SmartiscanPackageInstaller (org.smartiscan.packageinstaller), whose overrides
 # drop the A16 PackageInstaller from the image (PMS needs exactly one ACTION_INSTALL_PACKAGE system handler, so the
