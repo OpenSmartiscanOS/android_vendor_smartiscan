@@ -140,6 +140,13 @@ ifeq ($(SMARTISCAN_PACKAGEINSTALLER),1)
 PRODUCT_PACKAGES += SmartiscanPackageInstaller
 endif
 
+# P4.1 clock app (user 2026-12-21): SMARTISCAN_CLOCK=1 installs SmartiscanClock (org.smartiscan.clock),
+# which overrides the LineageOS DeskClock app. 0 leaves the LineageOS DeskClock app.
+SMARTISCAN_CLOCK ?= 1
+ifeq ($(SMARTISCAN_CLOCK),1)
+PRODUCT_PACKAGES += SmartiscanClock
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns
