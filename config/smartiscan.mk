@@ -147,6 +147,13 @@ ifeq ($(SMARTISCAN_CLOCK),1)
 PRODUCT_PACKAGES += SmartiscanClock
 endif
 
+# P4.2 notes app (user approved stage-1 scaffolding): SMARTISCAN_NOTES=1 installs SmartiscanNotes
+# (org.smartiscan.notes). LineageOS ships no upstream notes app, so there is nothing to override.
+SMARTISCAN_NOTES ?= 1
+ifeq ($(SMARTISCAN_NOTES),1)
+PRODUCT_PACKAGES += SmartiscanNotes
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns
