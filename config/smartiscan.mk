@@ -154,6 +154,11 @@ ifeq ($(SMARTISCAN_NOTES),1)
 PRODUCT_PACKAGES += SmartiscanNotes
 endif
 
+SMARTISCAN_CALENDAR ?= 1
+ifeq ($(SMARTISCAN_CALENDAR),1)
+PRODUCT_PACKAGES += SmartiscanCalendar
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns
