@@ -164,6 +164,12 @@ ifeq ($(SMARTISCAN_MUSIC),1)
 PRODUCT_PACKAGES += SmartiscanMusic
 endif
 
+# P4.9 Compass, optional on both emulator and device products.
+SMARTISCAN_COMPASS ?= 1
+ifeq ($(SMARTISCAN_COMPASS),1)
+PRODUCT_PACKAGES += SmartiscanCompass
+endif
+
 # Gesture navigation is the default, using the navbar-mode overlay that ships with A16. Enabled through
 # OverlayManagerService default overlays (on each user start while no navigation_bar_mode overlay is on, so a
 # switch to 3-button in Settings stays). Not a product/overlay/config/config.xml: a config file there turns
