@@ -170,6 +170,12 @@ ifeq ($(SMARTISCAN_CALENDAR),1)
 PRODUCT_PACKAGES += SmartiscanCalendar
 endif
 
+# Keep DocumentsUI available as the system SAF picker.
+SMARTISCAN_FILEMANAGER ?= 1
+ifeq ($(SMARTISCAN_FILEMANAGER),1)
+PRODUCT_PACKAGES += SmartiscanFileManager unrar
+endif
+
 SMARTISCAN_MUSIC ?= 1
 ifeq ($(SMARTISCAN_MUSIC),1)
 PRODUCT_PACKAGES += SmartiscanMusic
