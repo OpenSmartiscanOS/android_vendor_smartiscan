@@ -176,6 +176,11 @@ ifeq ($(SMARTISCAN_FILEMANAGER),1)
 PRODUCT_PACKAGES += SmartiscanFileManager unrar
 endif
 
+SMARTISCAN_VIDEO ?= 1
+ifeq ($(SMARTISCAN_VIDEO),1)
+PRODUCT_PACKAGES += SmartiscanVideo
+endif
+
 SMARTISCAN_MUSIC ?= 1
 ifeq ($(SMARTISCAN_MUSIC),1)
 PRODUCT_PACKAGES += SmartiscanMusic
