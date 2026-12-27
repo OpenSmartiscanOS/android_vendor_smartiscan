@@ -147,6 +147,17 @@ ifeq ($(SMARTISCAN_CLOCK),1)
 PRODUCT_PACKAGES += SmartiscanClock
 endif
 
+# P4.4 gallery app (user approved 2026-12-26): SMARTISCAN_GALLERY=1 installs SmartiscanGallery,
+# overrides Gallery2/Glimpse and points the static framework gallery role to org.smartiscan.gallery.
+# The Kotlin first implementation uses Android 16 public MediaStore/Exif APIs. The approved Rust
+# decode crate is scaffolded for profiling and remains unused until measurements justify native decoding.
+SMARTISCAN_GALLERY ?= 1
+ifeq ($(SMARTISCAN_GALLERY),1)
+PRODUCT_PACKAGES += SmartiscanGallery
+PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-gallery
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-gallery
+endif
+
 # P4.2 notes app (user approved stage-1 scaffolding): SMARTISCAN_NOTES=1 installs SmartiscanNotes
 # (org.smartiscan.notes). LineageOS ships no upstream notes app, so there is nothing to override.
 SMARTISCAN_NOTES ?= 1
