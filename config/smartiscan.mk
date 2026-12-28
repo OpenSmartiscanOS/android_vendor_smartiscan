@@ -186,6 +186,23 @@ ifeq ($(SMARTISCAN_MUSIC),1)
 PRODUCT_PACKAGES += SmartiscanMusic
 endif
 
+# P4.6 Only override LOS Recorder when selected.
+SMARTISCAN_RECORDER ?= 1
+ifeq ($(SMARTISCAN_RECORDER),1)
+PRODUCT_PACKAGES += SmartiscanRecorder
+endif
+
+# P4.7 Local search and its system_ext JNI index.
+SMARTISCAN_SEARCH ?= 1
+ifeq ($(SMARTISCAN_SEARCH),1)
+PRODUCT_PACKAGES += SmartiscanSearch
+endif
+
+SMARTISCAN_WEATHER ?= 1
+ifeq ($(SMARTISCAN_WEATHER),1)
+PRODUCT_PACKAGES += SmartiscanWeather
+endif
+
 # P4.9 Compass, optional on both emulator and device products.
 SMARTISCAN_COMPASS ?= 1
 ifeq ($(SMARTISCAN_COMPASS),1)
