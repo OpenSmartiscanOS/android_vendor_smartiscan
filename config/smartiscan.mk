@@ -252,3 +252,84 @@ ifneq ($(strip $(SMARTISCAN_DEFAULT_THEME)),)
 PRODUCT_SYSTEM_EXT_PROPERTIES += ro.smartiscan.default_theme=$(SMARTISCAN_DEFAULT_THEME)
 endif
 endif
+
+
+# P5 波次 1：独立产品开关，缺省预装；关掉应用同时撤下对应默认角色 overlay。
+# 共享按键仲裁器属于已集成 L5，不依附某一个可选应用。
+PRODUCT_PACKAGES += smartiscan-keyhandler
+
+SMARTISCAN_SPEECH ?= 1
+ifeq ($(SMARTISCAN_SPEECH),1)
+PRODUCT_PACKAGES += SmartiscanSpeech
+PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-speech
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-speech
+endif
+
+SMARTISCAN_TEXTBOOM ?= 1
+ifeq ($(SMARTISCAN_TEXTBOOM),1)
+PRODUCT_PACKAGES += SmartiscanTextBoom
+endif
+
+SMARTISCAN_KEYMAPPING ?= 1
+ifeq ($(SMARTISCAN_KEYMAPPING),1)
+PRODUCT_PACKAGES += SmartiscanKeyMapping smartiscan_keymappingd
+endif
+
+SMARTISCAN_BACKUP ?= 1
+ifeq ($(SMARTISCAN_BACKUP),1)
+PRODUCT_PACKAGES += SmartiscanBackup
+endif
+
+SMARTISCAN_WRITE ?= 1
+ifeq ($(SMARTISCAN_WRITE),1)
+PRODUCT_PACKAGES += SmartiscanWrite
+endif
+
+SMARTISCAN_WHITEBOARD ?= 1
+ifeq ($(SMARTISCAN_WHITEBOARD),1)
+PRODUCT_PACKAGES += SmartiscanWhiteBoard
+endif
+
+SMARTISCAN_NODISTURB ?= 1
+ifeq ($(SMARTISCAN_NODISTURB),1)
+PRODUCT_PACKAGES += SmartiscanNoDisturb
+PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-nodisturb
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-nodisturb
+endif
+
+SMARTISCAN_FAKECALL ?= 1
+ifeq ($(SMARTISCAN_FAKECALL),1)
+PRODUCT_PACKAGES += SmartiscanFakeCall
+endif
+
+SMARTISCAN_POWERSAVING ?= 1
+ifeq ($(SMARTISCAN_POWERSAVING),1)
+PRODUCT_PACKAGES += SmartiscanPowerSaving SmartiscanPowerSavingGuard SmartiscanPowerSavingStatusBarRuntime
+endif
+
+SMARTISCAN_SCREENRECORDER ?= 1
+ifeq ($(SMARTISCAN_SCREENRECORDER),1)
+PRODUCT_PACKAGES += SmartiscanScreenRecorder
+endif
+
+SMARTISCAN_IDEAPILLS ?= 1
+ifeq ($(SMARTISCAN_IDEAPILLS),1)
+PRODUCT_PACKAGES += SmartiscanIdeaPills privapp-permissions-org.smartiscan.ideapills.xml default-permissions-org.smartiscan.ideapills.xml
+endif
+
+SMARTISCAN_HEARINGAID ?= 1
+ifeq ($(SMARTISCAN_HEARINGAID),1)
+PRODUCT_PACKAGES += SmartiscanHearingAid
+endif
+
+SMARTISCAN_SECURITY ?= 1
+ifeq ($(SMARTISCAN_SECURITY),1)
+PRODUCT_PACKAGES += SmartiscanSecurity privapp-permissions-org.smartiscan.security-tasklock.xml privapp-permissions-org.smartiscan.security-clients.xml
+PRODUCT_PACKAGE_OVERLAYS += vendor/smartiscan/overlay-security
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/smartiscan/overlay-security
+endif
+
+SMARTISCAN_SIDEBAR ?= 1
+ifeq ($(SMARTISCAN_SIDEBAR),1)
+PRODUCT_PACKAGES += SmartiscanSidebar privapp-permissions-org.smartiscan.sidebar.xml
+endif

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Merge in vendor/smartiscan static framework overlay; never use RRO. -->
+<resources>
+    <string name="config_defaultOnDeviceSpeechRecognitionService" translatable="false">org.smartiscan.speech/org.smartiscan.speech.SmartiscanOnDeviceRecognitionService</string>
+</resources>

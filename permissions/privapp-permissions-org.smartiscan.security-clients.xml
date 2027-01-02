@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+ <privapp-permissions package="org.smartiscan.launcher"><permission name="org.smartiscan.permission.READ_BADGE" /></privapp-permissions>
+ <privapp-permissions package="org.smartiscan.settings"><permission name="org.smartiscan.permission.MANAGE_SECURITY" /></privapp-permissions>
+</permissions>

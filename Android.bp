@@ -7,3 +7,40 @@ prebuilt_etc {
     sub_dir: "permissions",
     system_ext_specific: true,
 }
+
+// P5.1 additive allowlist; retain the W0-12 Security permission module.
+prebuilt_etc {
+    name: "privapp-permissions-org.smartiscan.security-tasklock.xml",
+    src: "privapp-permissions-org.smartiscan.security-tasklock.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+// P5：独立安装权限片段，不覆盖应用原 allowlist。
+prebuilt_etc {
+    name: "privapp-permissions-org.smartiscan.security-clients.xml",
+    src: "permissions/privapp-permissions-org.smartiscan.security-clients.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-org.smartiscan.ideapills.xml",
+    src: "permissions/privapp-permissions-org.smartiscan.ideapills.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions-org.smartiscan.ideapills.xml",
+    src: "permissions/default-permissions-org.smartiscan.ideapills.xml",
+    sub_dir: "default-permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-org.smartiscan.sidebar.xml",
+    src: "permissions/privapp-permissions-org.smartiscan.sidebar.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

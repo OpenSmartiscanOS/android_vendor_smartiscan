@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<permissions>
+    <privapp-permissions package="org.smartiscan.sidebar">
+        <permission name="android.permission.WRITE_SECURE_SETTINGS" />
+        <permission name="android.permission.READ_CLIPBOARD_IN_BACKGROUND" />
+        <permission name="org.smartiscan.permission.MANAGE_SIDEBAR_DRAG" />
+        <permission name="org.smartiscan.permission.PIN_TASK" />
+    </privapp-permissions>
+</permissions>

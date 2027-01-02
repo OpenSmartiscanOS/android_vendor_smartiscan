@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions><privapp-permissions package="org.smartiscan.ideapills">
+    <permission name="org.smartiscan.permission.READ_IDEAPILLS" />
+    <permission name="org.smartiscan.permission.WRITE_IDEAPILLS" />
+    <permission name="org.smartiscan.permission.MANAGE_SETTINGS" />
+    <permission name="org.smartiscan.permission.USE_OFFLINE_SPEECH" />
+    <permission name="org.smartiscan.permission.MANAGE_OFFLINE_MODELS" />
+</privapp-permissions></permissions>

@@ -1,0 +1,5 @@
+<resources>
+    <!-- Build-time static overlay; merge colon-separated defaults with existing packages. -->
+    <string name="config_defaultCallScreening" translatable="false">org.smartiscan.nodisturb</string>
+    <string name="config_defaultDndAccessPackages" translatable="false">com.android.camera2:org.smartiscan.nodisturb</string>
+</resources>

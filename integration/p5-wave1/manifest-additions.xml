@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 仅为合并参考：现有 smartiscan remote 改为明确 file URI，14 项已登记。 -->
+<manifest>
+  <remote name="smartiscan" fetch="file:///VM/smartiscan-git" />
+  <!-- P5 波次 1：14 个独立应用；源码与 bare 仓统一使用 main。 -->
+  <project name="android_packages_apps_SmartiscanSpeech" path="packages/apps/SmartiscanSpeech" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanTextBoom" path="packages/apps/SmartiscanTextBoom" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanKeyMapping" path="packages/apps/SmartiscanKeyMapping" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanBackup" path="packages/apps/SmartiscanBackup" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanWrite" path="packages/apps/SmartiscanWrite" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanWhiteBoard" path="packages/apps/SmartiscanWhiteBoard" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanNoDisturb" path="packages/apps/SmartiscanNoDisturb" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanFakeCall" path="packages/apps/SmartiscanFakeCall" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanPowerSaving" path="packages/apps/SmartiscanPowerSaving" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanScreenRecorder" path="packages/apps/SmartiscanScreenRecorder" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanIdeaPills" path="packages/apps/SmartiscanIdeaPills" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanHearingAid" path="packages/apps/SmartiscanHearingAid" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanSecurity" path="packages/apps/SmartiscanSecurity" remote="smartiscan" revision="main" />
+  <project name="android_packages_apps_SmartiscanSidebar" path="packages/apps/SmartiscanSidebar" remote="smartiscan" revision="main" />
+</manifest>

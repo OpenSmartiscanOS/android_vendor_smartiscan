@@ -1,0 +1,170 @@
+{
+  "SmartiscanSpeech": {
+    "source_head": "70b24d159aa0180102d32f3c287cf9f35e368716",
+    "excluded": [],
+    "copied_count": 111,
+    "target": "packages/apps/SmartiscanSpeech",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanSpeech.git"
+  },
+  "SmartiscanTextBoom": {
+    "source_head": "855909dc8146d933ba880f5c6d01485ca3aeb4fc",
+    "excluded": [],
+    "copied_count": 115,
+    "target": "packages/apps/SmartiscanTextBoom",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanTextBoom.git"
+  },
+  "SmartiscanKeyMapping": {
+    "source_head": "67789475883e5d1062347e7b3061dc11880f970d",
+    "excluded": [
+      "Cargo.lock",
+      "Cargo.toml",
+      "contracts/aidl/Android.bp",
+      "contracts/aidl/aidl_api/smartiscan_keymapping_aidl/current/org/smartiscan/keymapping/IKeyMappingDaemon.aidl",
+      "contracts/aidl/aidl_api/smartiscan_keymapping_aidl/current/org/smartiscan/keymapping/IKeyMappingStateListener.aidl",
+      "contracts/aidl/org/smartiscan/keymapping/IKeyMappingDaemon.aidl",
+      "contracts/aidl/org/smartiscan/keymapping/IKeyMappingStateListener.aidl",
+      "daemon/Android.bp",
+      "daemon/Cargo.toml",
+      "daemon/core/Android.bp",
+      "daemon/core/CORE_NOTES.md",
+      "daemon/core/Cargo.toml",
+      "daemon/core/src/coords.rs",
+      "daemon/core/src/engine.rs",
+      "daemon/core/src/json.rs",
+      "daemon/core/src/lib.rs",
+      "daemon/core/src/profile.rs",
+      "daemon/core/src/slots.rs",
+      "daemon/core/tests/core.rs",
+      "daemon/deadman/Android.bp",
+      "daemon/deadman/Cargo.toml",
+      "daemon/deadman/src/lib.rs",
+      "daemon/examples/engine_bench.rs",
+      "daemon/smartiscan_keymappingd.rc",
+      "daemon/src/android.rs",
+      "daemon/src/lib.rs",
+      "daemon/src/linux_backend.rs",
+      "daemon/src/main.rs",
+      "daemon/sys/Android.bp",
+      "daemon/sys/Cargo.toml",
+      "daemon/sys/SYS_NOTES.md",
+      "daemon/sys/check_uapi.c",
+      "daemon/sys/src/lib.rs",
+      "daemon/sys/src/linux.rs",
+      "daemon/sys/src/tests.rs",
+      "sdk/src/org/smartiscan/sdk/keymapping/KeyMappingManager.kt",
+      "sepolicy/private/file_contexts",
+      "sepolicy/private/service_contexts",
+      "sepolicy/private/smartiscan_keymappingd.te"
+    ],
+    "copied_count": 33,
+    "target": "packages/apps/SmartiscanKeyMapping",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanKeyMapping.git",
+    "layout": "app/ 提升为正式仓根；daemon/sdk/sepolicy/contracts/aidl 归 W1-1 底座"
+  },
+  "SmartiscanBackup": {
+    "source_head": "fb4c963e90a94c1451c4e1fd78318c38a6062fb6",
+    "excluded": [],
+    "copied_count": 44,
+    "target": "packages/apps/SmartiscanBackup",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanBackup.git"
+  },
+  "SmartiscanWrite": {
+    "source_head": "b109a0a1562903412e9fae114d721fc594310055",
+    "excluded": [],
+    "copied_count": 36,
+    "target": "packages/apps/SmartiscanWrite",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanWrite.git"
+  },
+  "SmartiscanWhiteBoard": {
+    "source_head": "65aa7208f0f6551fa95c74120cecd4740046c1b3",
+    "excluded": [],
+    "copied_count": 30,
+    "target": "packages/apps/SmartiscanWhiteBoard",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanWhiteBoard.git"
+  },
+  "SmartiscanNoDisturb": {
+    "source_head": "1b4d7518a4bf0851d75a6a6e553f3c70fc7391a2",
+    "excluded": [],
+    "copied_count": 61,
+    "target": "packages/apps/SmartiscanNoDisturb",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanNoDisturb.git"
+  },
+  "SmartiscanFakeCall": {
+    "source_head": "65b4940928ea80c77955a7e5e8e136e5fcc81a70",
+    "excluded": [],
+    "copied_count": 53,
+    "target": "packages/apps/SmartiscanFakeCall",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanFakeCall.git"
+  },
+  "SmartiscanPowerSaving": {
+    "source_head": "73a21a44b3966219eb5bdc296b7831ba8f3f8ddb",
+    "excluded": [
+      "contract/src/org/smartiscan/sdk/powersaving/IPowerSavingStatusBar.aidl",
+      "runtime/Android.bp",
+      "runtime/AndroidManifest.xml",
+      "runtime/build.gradle",
+      "runtime/src/org/smartiscan/runtime/powersaving/PowerSavingStatusBarService.java"
+    ],
+    "copied_count": 49,
+    "target": "packages/apps/SmartiscanPowerSaving",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanPowerSaving.git"
+  },
+  "SmartiscanScreenRecorder": {
+    "source_head": "6bee749618950902b00e56cf9e703bed77f3910b",
+    "excluded": [],
+    "copied_count": 62,
+    "target": "packages/apps/SmartiscanScreenRecorder",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanScreenRecorder.git"
+  },
+  "SmartiscanIdeaPills": {
+    "source_head": "c6026447a451eab5116e993a61bb2336669860dc",
+    "excluded": [
+      "sdk/src/org/smartiscan/sdk/ideapills/IdeaPillsContract.kt",
+      "sdk/src/org/smartiscan/sdk/ideapills/IdeaPillsManager.kt"
+    ],
+    "copied_count": 57,
+    "target": "packages/apps/SmartiscanIdeaPills",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanIdeaPills.git"
+  },
+  "SmartiscanHearingAid": {
+    "source_head": "5d17da5897e6f332bece555c6a006ec3d0e2ec63",
+    "excluded": [],
+    "copied_count": 61,
+    "target": "packages/apps/SmartiscanHearingAid",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanHearingAid.git"
+  },
+  "SmartiscanSecurity": {
+    "source_head": "e25270a32fcc13afc837e30a3b16f55f8e42e94f",
+    "excluded": [
+      "aidl_api/smartiscan_security_aidl/current/org/smartiscan/sdk/security/aidl/AuthResult.aidl",
+      "aidl_api/smartiscan_security_aidl/current/org/smartiscan/sdk/security/aidl/GameConfiguration.aidl",
+      "aidl_api/smartiscan_security_aidl/current/org/smartiscan/sdk/security/aidl/ISecurityService.aidl",
+      "aidl_api/smartiscan_security_aidl/current/org/smartiscan/sdk/security/aidl/MemoryApp.aidl",
+      "aidl_api/smartiscan_security_aidl/current/org/smartiscan/sdk/security/aidl/MemoryResult.aidl",
+      "aidl_api/smartiscan_security_aidl/current/org/smartiscan/sdk/security/aidl/SecurityPolicy.aidl",
+      "compileStubs/org/smartiscan/sdk/internal/BinderLookup.kt",
+      "runtime/java/org/smartiscan/server/security/RecentsGuard.java",
+      "runtime/java/org/smartiscan/server/security/SecurityManagerService.java",
+      "runtime/platform/org/smartiscan/server/security/AndroidSecuritySystemService.java",
+      "sdk/src/org/smartiscan/sdk/security/SecurityRuntimeManager.kt"
+    ],
+    "copied_count": 80,
+    "target": "packages/apps/SmartiscanSecurity",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanSecurity.git"
+  },
+  "SmartiscanSidebar": {
+    "source_head": "324cb568e0b29c20139257f4941cff078d18949f",
+    "excluded": [
+      "runtime/java/org/smartiscan/server/AndroidSidebarDragBinder.java",
+      "runtime/java/org/smartiscan/server/SidebarDragService.java",
+      "sdk/aidl/org/smartiscan/sdk/sidebar/ISidebarDragService.aidl",
+      "sdk/src/org/smartiscan/sdk/internal/SidebarDragClient.kt",
+      "sdk/src/org/smartiscan/sdk/sidebar/SidebarDragManager.java",
+      "shell/src/com/android/wm/shell/sidebar/SidebarTaskHostController.java",
+      "shell/src/org/smartiscan/systemui/sidebar/SidebarTaskHostService.java"
+    ],
+    "copied_count": 66,
+    "target": "packages/apps/SmartiscanSidebar",
+    "bare": "/VM/smartiscan-git/android_packages_apps_SmartiscanSidebar.git"
+  }
+}
